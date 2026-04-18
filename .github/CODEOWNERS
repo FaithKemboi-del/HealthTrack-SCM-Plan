@@ -1,0 +1,9 @@
+# The Tech Lead owns the SCM Plan itself 
+README.md       FaithKemboi-del 
+ 
+# The Database Team owns all SQL files 
+*.sql           FaithKemboi-del
+ 
+# The Frontend Team owns all Javascript 
+*.js            FaithKemboi-del
+ 
